@@ -8,9 +8,9 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+      fontFamily: {
+        oswald: ['var(--font-oswald)'],
+        sans: ['var(--font-roboto)'],
       },
     },
   },
