@@ -79,7 +79,7 @@ export const handymanData = {
         email: "info@handymanshowcase.com",
         address: "İstanbul, Türkiye",
         whatsappLink: "https://wa.me/905550000000",
-        whatsapp: "905302308040",
+        whatsapp: "905550000000",
         whatsappMessage: "Merhaba, randevu ve fiyatlar hakkında bilgi almak istiyorum.",
     },
 };

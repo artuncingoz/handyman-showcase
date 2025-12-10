@@ -1,11 +1,11 @@
 // src/components/WhatsAppButton.tsx
 'use client';
 
-import { agencyConfig } from '@/data/agencyConfig';
+import { handymanData } from '@/data/handymanConfig';
 import { useEffect, useState } from 'react';
 
 export default function WhatsAppButton() {
-    const { contact } = agencyConfig;
+    const { contact } = handymanData;
     const [isVisible, setIsVisible] = useState(false);
 
     // Sayfa yüklendiğinde butonun hafifçe belirmesi için

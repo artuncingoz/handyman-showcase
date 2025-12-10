@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Oswald, Roboto_Condensed } from "next/font/google";
 import "./globals.css";
-import WhatsAppButton from "@/components/handyman/WhatsAppButton";
+import FloatingWhatsApp from "@/components/handyman/WhatsAppButton"; // <--- 1. IMPORT ET
+
 const oswald = Oswald({ subsets: ["latin"], variable: "--font-oswald" });
 const roboto = Roboto_Condensed({ subsets: ["latin"], variable: "--font-roboto" });
 
@@ -19,7 +20,7 @@ export default function RootLayout({
     <html lang="tr">
       <body className={`${oswald.variable} ${roboto.variable} bg-zinc-950 text-zinc-100 font-sans antialiased`}>
         {children}
-        <WhatsAppButton />
+        <FloatingWhatsApp /> {/* <--- 2. BİLEŞENİ EKLE */}
       </body>
     </html>
   );
